@@ -1,0 +1,1632 @@
+[
+  {
+    "name": "L1",
+    "road_right_y_m": -4,
+    "road_left_y_m": 4,
+    "gates": [
+      {
+        "s_start_m": 14,
+        "s_end_m": 20,
+        "right_y_m": -1.1,
+        "left_y_m": 1.5,
+        "left_tag": "H",
+        "right_tag": "L"
+      },
+      {
+        "s_start_m": 28,
+        "s_end_m": 34,
+        "right_y_m": -1.9,
+        "left_y_m": 0.7,
+        "left_tag": "L",
+        "right_tag": "H"
+      }
+    ],
+    "obstacles": [
+      {
+        "vertices": [
+          [
+            14,
+            -4
+          ],
+          [
+            20,
+            -4
+          ],
+          [
+            20,
+            -1.1
+          ],
+          [
+            14,
+            -1.1
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            14,
+            1.5
+          ],
+          [
+            20,
+            1.5
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            14,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "H",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            28,
+            -4
+          ],
+          [
+            34,
+            -4
+          ],
+          [
+            34,
+            -1.9
+          ],
+          [
+            28,
+            -1.9
+          ]
+        ],
+        "side": "right",
+        "tag": "H",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            28,
+            0.7
+          ],
+          [
+            34,
+            0.7
+          ],
+          [
+            34,
+            4
+          ],
+          [
+            28,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            0,
+            -5
+          ],
+          [
+            60,
+            -5
+          ],
+          [
+            60,
+            -4
+          ],
+          [
+            0,
+            -4
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": null
+      },
+      {
+        "vertices": [
+          [
+            0,
+            4
+          ],
+          [
+            60,
+            4
+          ],
+          [
+            60,
+            5
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": null
+      }
+    ]
+  },
+  {
+    "name": "L2",
+    "road_right_y_m": -4,
+    "road_left_y_m": 4,
+    "gates": [
+      {
+        "s_start_m": 14,
+        "s_end_m": 20,
+        "right_y_m": -1,
+        "left_y_m": 1.75,
+        "left_tag": "H",
+        "right_tag": "L"
+      },
+      {
+        "s_start_m": 27,
+        "s_end_m": 33,
+        "right_y_m": -1.85,
+        "left_y_m": 0.6,
+        "left_tag": "L",
+        "right_tag": "H"
+      }
+    ],
+    "obstacles": [
+      {
+        "vertices": [
+          [
+            14,
+            -4
+          ],
+          [
+            20,
+            -4
+          ],
+          [
+            20,
+            -1
+          ],
+          [
+            14,
+            -1
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            14,
+            1.75
+          ],
+          [
+            20,
+            1.75
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            14,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "H",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            27,
+            -4
+          ],
+          [
+            33,
+            -4
+          ],
+          [
+            33,
+            -1.85
+          ],
+          [
+            27,
+            -1.85
+          ]
+        ],
+        "side": "right",
+        "tag": "H",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            27,
+            0.6
+          ],
+          [
+            33,
+            0.6
+          ],
+          [
+            33,
+            4
+          ],
+          [
+            27,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            0,
+            -5
+          ],
+          [
+            60,
+            -5
+          ],
+          [
+            60,
+            -4
+          ],
+          [
+            0,
+            -4
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": null
+      },
+      {
+        "vertices": [
+          [
+            0,
+            4
+          ],
+          [
+            60,
+            4
+          ],
+          [
+            60,
+            5
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": null
+      }
+    ]
+  },
+  {
+    "name": "L3",
+    "road_right_y_m": -4,
+    "road_left_y_m": 4,
+    "gates": [
+      {
+        "s_start_m": 14,
+        "s_end_m": 20,
+        "right_y_m": -0.7,
+        "left_y_m": 1.8,
+        "left_tag": "L",
+        "right_tag": "H"
+      },
+      {
+        "s_start_m": 29,
+        "s_end_m": 35,
+        "right_y_m": -1.8,
+        "left_y_m": 0.7,
+        "left_tag": "H",
+        "right_tag": "L"
+      }
+    ],
+    "obstacles": [
+      {
+        "vertices": [
+          [
+            14,
+            -4
+          ],
+          [
+            20,
+            -4
+          ],
+          [
+            20,
+            -0.7
+          ],
+          [
+            14,
+            -0.7
+          ]
+        ],
+        "side": "right",
+        "tag": "H",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            14,
+            1.8
+          ],
+          [
+            20,
+            1.8
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            14,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            29,
+            -4
+          ],
+          [
+            35,
+            -4
+          ],
+          [
+            35,
+            -1.8
+          ],
+          [
+            29,
+            -1.8
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            29,
+            0.7
+          ],
+          [
+            35,
+            0.7
+          ],
+          [
+            35,
+            4
+          ],
+          [
+            29,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "H",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            0,
+            -5
+          ],
+          [
+            60,
+            -5
+          ],
+          [
+            60,
+            -4
+          ],
+          [
+            0,
+            -4
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": null
+      },
+      {
+        "vertices": [
+          [
+            0,
+            4
+          ],
+          [
+            60,
+            4
+          ],
+          [
+            60,
+            5
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": null
+      }
+    ]
+  },
+  {
+    "name": "L4",
+    "road_right_y_m": -4,
+    "road_left_y_m": 4,
+    "gates": [
+      {
+        "s_start_m": 14,
+        "s_end_m": 20,
+        "right_y_m": -0.8,
+        "left_y_m": 1.8,
+        "left_tag": "L",
+        "right_tag": "H"
+      },
+      {
+        "s_start_m": 28,
+        "s_end_m": 34,
+        "right_y_m": -1.8,
+        "left_y_m": 0.8,
+        "left_tag": "H",
+        "right_tag": "L"
+      }
+    ],
+    "obstacles": [
+      {
+        "vertices": [
+          [
+            14,
+            -4
+          ],
+          [
+            20,
+            -4
+          ],
+          [
+            20,
+            -0.8
+          ],
+          [
+            14,
+            -0.8
+          ]
+        ],
+        "side": "right",
+        "tag": "H",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            14,
+            1.8
+          ],
+          [
+            20,
+            1.8
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            14,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            28,
+            -4
+          ],
+          [
+            34,
+            -4
+          ],
+          [
+            34,
+            -1.8
+          ],
+          [
+            28,
+            -1.8
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            28,
+            0.8
+          ],
+          [
+            34,
+            0.8
+          ],
+          [
+            34,
+            4
+          ],
+          [
+            28,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "H",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            0,
+            -5
+          ],
+          [
+            60,
+            -5
+          ],
+          [
+            60,
+            -4
+          ],
+          [
+            0,
+            -4
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": null
+      },
+      {
+        "vertices": [
+          [
+            0,
+            4
+          ],
+          [
+            60,
+            4
+          ],
+          [
+            60,
+            5
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": null
+      }
+    ]
+  },
+  {
+    "name": "L5",
+    "road_right_y_m": -4,
+    "road_left_y_m": 4,
+    "gates": [
+      {
+        "s_start_m": 12,
+        "s_end_m": 18,
+        "right_y_m": -1.5,
+        "left_y_m": 1.9,
+        "left_tag": "H",
+        "right_tag": "L"
+      },
+      {
+        "s_start_m": 38,
+        "s_end_m": 44,
+        "right_y_m": -1.9,
+        "left_y_m": 1.5,
+        "left_tag": "L",
+        "right_tag": "H"
+      }
+    ],
+    "obstacles": [
+      {
+        "vertices": [
+          [
+            12,
+            -4
+          ],
+          [
+            18,
+            -4
+          ],
+          [
+            18,
+            -1.5
+          ],
+          [
+            12,
+            -1.5
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            12,
+            1.9
+          ],
+          [
+            18,
+            1.9
+          ],
+          [
+            18,
+            4
+          ],
+          [
+            12,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "H",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            38,
+            -4
+          ],
+          [
+            44,
+            -4
+          ],
+          [
+            44,
+            -1.9
+          ],
+          [
+            38,
+            -1.9
+          ]
+        ],
+        "side": "right",
+        "tag": "H",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            38,
+            1.5
+          ],
+          [
+            44,
+            1.5
+          ],
+          [
+            44,
+            4
+          ],
+          [
+            38,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            0,
+            -5
+          ],
+          [
+            60,
+            -5
+          ],
+          [
+            60,
+            -4
+          ],
+          [
+            0,
+            -4
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": null
+      },
+      {
+        "vertices": [
+          [
+            0,
+            4
+          ],
+          [
+            60,
+            4
+          ],
+          [
+            60,
+            5
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": null
+      }
+    ]
+  },
+  {
+    "name": "L1_gap_6",
+    "road_right_y_m": -4,
+    "road_left_y_m": 4,
+    "gates": [
+      {
+        "s_start_m": 14,
+        "s_end_m": 20,
+        "right_y_m": -1.1,
+        "left_y_m": 1.5,
+        "left_tag": "H",
+        "right_tag": "L"
+      },
+      {
+        "s_start_m": 26,
+        "s_end_m": 32,
+        "right_y_m": -1.9,
+        "left_y_m": 0.7,
+        "left_tag": "L",
+        "right_tag": "H"
+      }
+    ],
+    "obstacles": [
+      {
+        "vertices": [
+          [
+            14,
+            -4
+          ],
+          [
+            20,
+            -4
+          ],
+          [
+            20,
+            -1.1
+          ],
+          [
+            14,
+            -1.1
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            14,
+            1.5
+          ],
+          [
+            20,
+            1.5
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            14,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "H",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            26,
+            -4
+          ],
+          [
+            32,
+            -4
+          ],
+          [
+            32,
+            -1.9
+          ],
+          [
+            26,
+            -1.9
+          ]
+        ],
+        "side": "right",
+        "tag": "H",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            26,
+            0.7
+          ],
+          [
+            32,
+            0.7
+          ],
+          [
+            32,
+            4
+          ],
+          [
+            26,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            0,
+            -5
+          ],
+          [
+            60,
+            -5
+          ],
+          [
+            60,
+            -4
+          ],
+          [
+            0,
+            -4
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": null
+      },
+      {
+        "vertices": [
+          [
+            0,
+            4
+          ],
+          [
+            60,
+            4
+          ],
+          [
+            60,
+            5
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": null
+      }
+    ]
+  },
+  {
+    "name": "L1_gap_10",
+    "road_right_y_m": -4,
+    "road_left_y_m": 4,
+    "gates": [
+      {
+        "s_start_m": 14,
+        "s_end_m": 20,
+        "right_y_m": -1.1,
+        "left_y_m": 1.5,
+        "left_tag": "H",
+        "right_tag": "L"
+      },
+      {
+        "s_start_m": 30,
+        "s_end_m": 36,
+        "right_y_m": -1.9,
+        "left_y_m": 0.7,
+        "left_tag": "L",
+        "right_tag": "H"
+      }
+    ],
+    "obstacles": [
+      {
+        "vertices": [
+          [
+            14,
+            -4
+          ],
+          [
+            20,
+            -4
+          ],
+          [
+            20,
+            -1.1
+          ],
+          [
+            14,
+            -1.1
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            14,
+            1.5
+          ],
+          [
+            20,
+            1.5
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            14,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "H",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            30,
+            -4
+          ],
+          [
+            36,
+            -4
+          ],
+          [
+            36,
+            -1.9
+          ],
+          [
+            30,
+            -1.9
+          ]
+        ],
+        "side": "right",
+        "tag": "H",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            30,
+            0.7
+          ],
+          [
+            36,
+            0.7
+          ],
+          [
+            36,
+            4
+          ],
+          [
+            30,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            0,
+            -5
+          ],
+          [
+            60,
+            -5
+          ],
+          [
+            60,
+            -4
+          ],
+          [
+            0,
+            -4
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": null
+      },
+      {
+        "vertices": [
+          [
+            0,
+            4
+          ],
+          [
+            60,
+            4
+          ],
+          [
+            60,
+            5
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": null
+      }
+    ]
+  },
+  {
+    "name": "L1_gap_12",
+    "road_right_y_m": -4,
+    "road_left_y_m": 4,
+    "gates": [
+      {
+        "s_start_m": 14,
+        "s_end_m": 20,
+        "right_y_m": -1.1,
+        "left_y_m": 1.5,
+        "left_tag": "H",
+        "right_tag": "L"
+      },
+      {
+        "s_start_m": 32,
+        "s_end_m": 38,
+        "right_y_m": -1.9,
+        "left_y_m": 0.7,
+        "left_tag": "L",
+        "right_tag": "H"
+      }
+    ],
+    "obstacles": [
+      {
+        "vertices": [
+          [
+            14,
+            -4
+          ],
+          [
+            20,
+            -4
+          ],
+          [
+            20,
+            -1.1
+          ],
+          [
+            14,
+            -1.1
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            14,
+            1.5
+          ],
+          [
+            20,
+            1.5
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            14,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "H",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            32,
+            -4
+          ],
+          [
+            38,
+            -4
+          ],
+          [
+            38,
+            -1.9
+          ],
+          [
+            32,
+            -1.9
+          ]
+        ],
+        "side": "right",
+        "tag": "H",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            32,
+            0.7
+          ],
+          [
+            38,
+            0.7
+          ],
+          [
+            38,
+            4
+          ],
+          [
+            32,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            0,
+            -5
+          ],
+          [
+            60,
+            -5
+          ],
+          [
+            60,
+            -4
+          ],
+          [
+            0,
+            -4
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": null
+      },
+      {
+        "vertices": [
+          [
+            0,
+            4
+          ],
+          [
+            60,
+            4
+          ],
+          [
+            60,
+            5
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": null
+      }
+    ]
+  },
+  {
+    "name": "L2_gap_9",
+    "road_right_y_m": -4,
+    "road_left_y_m": 4,
+    "gates": [
+      {
+        "s_start_m": 14,
+        "s_end_m": 20,
+        "right_y_m": -1,
+        "left_y_m": 1.75,
+        "left_tag": "H",
+        "right_tag": "L"
+      },
+      {
+        "s_start_m": 29,
+        "s_end_m": 35,
+        "right_y_m": -1.85,
+        "left_y_m": 0.6,
+        "left_tag": "L",
+        "right_tag": "H"
+      }
+    ],
+    "obstacles": [
+      {
+        "vertices": [
+          [
+            14,
+            -4
+          ],
+          [
+            20,
+            -4
+          ],
+          [
+            20,
+            -1
+          ],
+          [
+            14,
+            -1
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            14,
+            1.75
+          ],
+          [
+            20,
+            1.75
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            14,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "H",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            29,
+            -4
+          ],
+          [
+            35,
+            -4
+          ],
+          [
+            35,
+            -1.85
+          ],
+          [
+            29,
+            -1.85
+          ]
+        ],
+        "side": "right",
+        "tag": "H",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            29,
+            0.6
+          ],
+          [
+            35,
+            0.6
+          ],
+          [
+            35,
+            4
+          ],
+          [
+            29,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            0,
+            -5
+          ],
+          [
+            60,
+            -5
+          ],
+          [
+            60,
+            -4
+          ],
+          [
+            0,
+            -4
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": null
+      },
+      {
+        "vertices": [
+          [
+            0,
+            4
+          ],
+          [
+            60,
+            4
+          ],
+          [
+            60,
+            5
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": null
+      }
+    ]
+  },
+  {
+    "name": "L2_gap_11",
+    "road_right_y_m": -4,
+    "road_left_y_m": 4,
+    "gates": [
+      {
+        "s_start_m": 14,
+        "s_end_m": 20,
+        "right_y_m": -1,
+        "left_y_m": 1.75,
+        "left_tag": "H",
+        "right_tag": "L"
+      },
+      {
+        "s_start_m": 31,
+        "s_end_m": 37,
+        "right_y_m": -1.85,
+        "left_y_m": 0.6,
+        "left_tag": "L",
+        "right_tag": "H"
+      }
+    ],
+    "obstacles": [
+      {
+        "vertices": [
+          [
+            14,
+            -4
+          ],
+          [
+            20,
+            -4
+          ],
+          [
+            20,
+            -1
+          ],
+          [
+            14,
+            -1
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            14,
+            1.75
+          ],
+          [
+            20,
+            1.75
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            14,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "H",
+        "gate": 1
+      },
+      {
+        "vertices": [
+          [
+            31,
+            -4
+          ],
+          [
+            37,
+            -4
+          ],
+          [
+            37,
+            -1.85
+          ],
+          [
+            31,
+            -1.85
+          ]
+        ],
+        "side": "right",
+        "tag": "H",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            31,
+            0.6
+          ],
+          [
+            37,
+            0.6
+          ],
+          [
+            37,
+            4
+          ],
+          [
+            31,
+            4
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": 2
+      },
+      {
+        "vertices": [
+          [
+            0,
+            -5
+          ],
+          [
+            60,
+            -5
+          ],
+          [
+            60,
+            -4
+          ],
+          [
+            0,
+            -4
+          ]
+        ],
+        "side": "right",
+        "tag": "L",
+        "gate": null
+      },
+      {
+        "vertices": [
+          [
+            0,
+            4
+          ],
+          [
+            60,
+            4
+          ],
+          [
+            60,
+            5
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "side": "left",
+        "tag": "L",
+        "gate": null
+      }
+    ]
+  }
+]

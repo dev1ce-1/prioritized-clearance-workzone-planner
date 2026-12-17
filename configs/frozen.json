@@ -1,0 +1,124 @@
+{
+  "protocol": "Development selection before independent S2/S3/S4",
+  "observed_resolution_m": 0.1,
+  "selection_protocol": {
+    "development_layouts": [
+      "L2",
+      "L2_gap_9",
+      "L1"
+    ],
+    "trials_per_layout_and_point": 1,
+    "B1_budget_tiers": [
+      3,
+      5,
+      7,
+      9
+    ],
+    "B3_weight_scan": [
+      0.01,
+      0.03162277660168379,
+      0.1,
+      0.31622776601683794,
+      1.0,
+      3.1622776601683795,
+      10.0,
+      31.622776601683793,
+      100.0
+    ],
+    "B1_rule": "Choose the smallest budget with best success count, P95 <= 200 ms per development trial, and same per-layout status as all denser budgets, within 2 cm and 0.5 s on joint successes. If no pairwise plateau, use the densest 200 ms tier among the best success count and flag no plateau.",
+    "B3_rule": "Maximize primary successes, then minimize mean D_H on successes, then minimize mean time and select the smaller tracking ratio for ties.",
+    "margin_definitions": {
+      "primary_success_noninferiority_percentage_points": 5.0,
+      "paired_passage_time_equivalence_seconds": 0.5,
+      "paired_personnel_deficit_equivalence_cm": 2.0,
+      "meaningful_personnel_deficit_reduction_strictly_above_cm": 2.0,
+      "interval_level": 0.95,
+      "runtime_p95_limit_ms": 200.0
+    }
+  },
+  "B1": {
+    "budget": 7,
+    "budget_plateau_verified": false,
+    "development_p95_gate": true,
+    "time_s": [
+      3.0,
+      4.2,
+      2.0,
+      3.6,
+      2.5,
+      4.8,
+      1.4
+    ],
+    "target_speeds": [
+      6.0,
+      3.0,
+      1.25,
+      4.5,
+      2.25,
+      0.6,
+      5.25
+    ],
+    "lateral_fractions": [
+      0.0,
+      0.7,
+      -0.7,
+      0.35,
+      -0.35,
+      0.92,
+      -0.92
+    ]
+  },
+  "B3": {
+    "tracking_ratio": 0.01,
+    "curve": [
+      0.01,
+      0.03162277660168379,
+      0.1,
+      0.31622776601683794,
+      1.0,
+      3.1622776601683795,
+      10.0,
+      31.622776601683793,
+      100.0
+    ]
+  },
+  "B4": {
+    "margins": [
+      0.0,
+      0.2,
+      0.4
+    ],
+    "primary_margin": 0.2
+  },
+  "Ours": {
+    "epsilon_h": 0.0,
+    "sensitivity_epsilon_h": 0.03
+  },
+  "S1": {
+    "gap_m": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      16,
+      20
+    ],
+    "factorial_gap_m": [
+      7,
+      8,
+      9,
+      10,
+      12,
+      16
+    ],
+    "lookahead_m": [
+      20.0,
+      60.0
+    ],
+    "peek_definition": "Rear-axle range, plus front support and stopping allowance in observed box",
+    "single_gate": "L2 gate 1 only",
+    "far_same_side": "L2 gap 20, same-side H labels and unchanged geometry"
+  }
+}

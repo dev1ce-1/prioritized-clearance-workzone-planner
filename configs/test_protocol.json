@@ -1,0 +1,54 @@
+{
+  "s2_seed": 64201987,
+  "closed_seed": 64201988,
+  "s4_seed": 64201989,
+  "bootstrap_seed": 64201990,
+  "paired_layouts": 100,
+  "closed_anchors": 10,
+  "s3_slice": [
+    0,
+    20
+  ],
+  "s4_slice": [
+    20,
+    40
+  ],
+  "width_m": [
+    2.4,
+    2.85
+  ],
+  "offset_m": [
+    0.6,
+    1.15
+  ],
+  "gap_m": [
+    7.5,
+    14
+  ],
+  "first_gate_start_m": [
+    13,
+    16
+  ],
+  "common_lateral_shift_m": [
+    -0.2,
+    0.2
+  ],
+  "gate_length_m": 6,
+  "asymmetry_threshold_m": 0.12,
+  "bootstrap_resamples": 10000,
+  "noise": {
+    "rho": 0.8,
+    "amplitude_cells": 1,
+    "ticks": 150,
+    "obstacles": "coherent lateral shift of observed gate columns; outer road boundary fixed",
+    "sustained_signs": "balanced 10/10"
+  },
+  "s3_deadband_m": 0.01,
+  "witness": {
+    "maximum_time_s": 30,
+    "initial_speed_mps": 4,
+    "strict_minimum_clearance_m": 0.2,
+    "precheck_padding_m": 0.001
+  },
+  "signed_difference": "Ours 0 minus comparator, negative is lower"
+}
